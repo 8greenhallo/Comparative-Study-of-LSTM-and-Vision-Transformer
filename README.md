@@ -147,7 +147,7 @@ not two different datasets.
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/<your-username>/lstm-vs-vit-comparative-study.git
+git clone https://github.com/8greenhallo/Comparative-Study-of-LSTM-and-Vision-Transformer.git
 cd lstm-vs-vit-comparative-study
 ```
 
