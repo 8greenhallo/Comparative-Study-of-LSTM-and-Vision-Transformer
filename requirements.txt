@@ -1,0 +1,25 @@
+# ===========================================================
+# Requirements for: Comparative Study of LSTM and Vision Transformer
+# Tested with Python 3.10 / 3.11
+# ===========================================================
+
+# --- Shared: data handling, preprocessing, evaluation, plotting ---
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.0
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# --- LSTM experiment (Human Activity Recognition) ---
+tensorflow==2.16.1
+kagglehub==0.3.6          # downloads uciml/human-activity-recognition-with-smartphones
+
+# --- Vision Transformer experiment (Fashion-MNIST, from scratch) ---
+torch==2.3.1
+torchvision==0.18.1
+tqdm==4.66.4
+
+# --- Notebook runtime ---
+jupyter==1.0.0
+ipykernel==6.29.4
